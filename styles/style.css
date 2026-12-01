@@ -1,0 +1,60 @@
+html {
+  font-family: "Kaisei Decol", serif;
+}
+
+body {
+    background-color: #F7F7F4;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+  border: 1px solid black;
+}
+
+p {
+  font-size: 30px;
+  line-height: 2;
+  letter-spacing: 1px;
+  color: red;
+  font-family: "Zen Antique", serif;
+}
+
+li {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+a {
+ 
+  font-family: "Kaisei Decol", serif;
+
+}
+
+.babelia {
+    width: 640px;
+    margin: 0;
+    text-align: center;
+}
+.babelia img {
+    width: 100%;
+    display: block;
+}
+.babelia figcaption {
+    padding: 8px 0;
+    font-style: italic;
+}
+
+.site-footer {
+    background-color: #888;
+    color: #fff;
+    text-align: center;
+    padding: 24px 16px;
+}
+.site-footer p {
+  font-family: sans-serif;
+  font-size: 15px;
+  color: #fff;
+}
