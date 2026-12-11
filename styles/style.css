@@ -6,13 +6,13 @@ body {
     background-color: #F7F7F4;
 }
 
-h1 {
+.headtx {
   font-size: 60px;
   text-align: center;
   border: 1px solid black;
 }
 
-p {
+.reisyo {
   font-size: 30px;
   line-height: 2;
   letter-spacing: 1px;
@@ -33,16 +33,16 @@ a {
 
 }
 
-.babelia {
+.image {
     width: 640px;
     margin: 0;
     text-align: center;
 }
-.babelia img {
+.image img {
     width: 100%;
     display: block;
 }
-.babelia figcaption {
+.image figcaption {
     padding: 8px 0;
     font-style: italic;
 }
@@ -57,4 +57,8 @@ a {
   font-family: sans-serif;
   font-size: 15px;
   color: #fff;
+}
+.utc-clock {
+  font-family: monospace;
+  font-variant-numeric: tabular-nums; /* 数字の幅をそろえて、表示が左右に揺れないようにする */
 }
