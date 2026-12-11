@@ -51,6 +51,19 @@ a {
   width: 640px;
 }
 
+.spotify-alice {
+    width: 320px;
+    margin: 0;
+    text-align: center;
+}
+.spotify-alice img {
+    width: 100%;
+    display: block;
+}
+.spotify-alice figcaption {
+    padding: 8px 0;
+}
+
 .site-footer {
     background-color: #888;
     color: #fff;
