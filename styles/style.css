@@ -27,41 +27,35 @@ li {
   letter-spacing: 1px;
 }
 
-a {
- 
-  font-family: "Kaisei Decol", serif;
-
-}
-
 .image {
-    max-width: 640px;
-    margin: 0;
-    text-align: center;
+  max-width: 640px;
+  margin: 0;
+  text-align: center;
 }
 .image img {
-    max-width: 100%;
-    display: block;
+  width: 100%;
+  display: block;
 }
+
 .image figcaption {
     padding: 8px 0;
     font-style: italic;
 }
 
-.spotify {
-  max-width: 640px;
+.narrow {
+  max-width: 320px;
 }
 
-.spotify-alice {
-    max-width: 320px;
-    margin: 0;
-    text-align: center;
+.spotify-alice figcaption{
+  font-style: normal;
 }
-.spotify-alice img {
-    max-width: 100%;
-    display: block;
-}
-.spotify-alice figcaption {
-    padding: 8px 0;
+
+.spotify {
+  width: 100%;
+  max-width: 640px;
+  height: 352px;
+  border: 0;
+  border-radius: 12px;
 }
 
 .site-footer {
@@ -74,8 +68,4 @@ a {
   font-family: sans-serif;
   font-size: 15px;
   color: #fff;
-}
-.utc-clock {
-  font-family: monospace;
-  font-variant-numeric: tabular-nums; /* 数字の幅をそろえて、表示が左右に揺れないようにする */
 }
